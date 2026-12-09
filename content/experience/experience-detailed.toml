@@ -6,6 +6,9 @@ location = "Roseville, CA"
 link = "https://www.hpe.com/us/en/hpe-labs/quantum-computing.html"
 badge = "November 2026 - Present"
 subtitle = "Senior Research Engineer"
+content = """
+- Building software for Quantum Supercomputers
+"""
 
 [[item]]
 title = "QuEra Computing Inc."
