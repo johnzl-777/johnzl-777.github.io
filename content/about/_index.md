@@ -14,11 +14,11 @@ reaction = false
 +++
 # About
 
-I'm a Quantum (and classical!) Software Engineer born and raised in Northern California with a love for all things science and poetry. I graduated from [UC Davis](https://engineering.ucdavis.edu/) with a Bachelor's degree in Computer Science and Engineering (CSE) in '22 and spent a little over four years in Boston, MA working on neutral atom quantum computers before returning to California to continue work towards practical quantum computation.
+I'm a Quantum (and classical!) Software Engineer born and raised in NorCal with a love for all things science and poetry. I graduated from UC Davis with a Bachelor's degree in Computer Science and Engineering (CSE) in '22 and spent a little over four years in Boston, MA working on neutral atom quantum computers before returning to California to continue work towards practical quantum computation.
 
-(In no particular order) I'm a big fan of:
+I'm a big fan of ((In no particular order):
 - Old computers - more noise, more blinking lights, and more buttons/switches please!
-- Unique programming languages/real languages - Huge Prolog fan here
+- Languages for humans and computers
 - Cats 🐈🐈‍⬛!- I have a huge soft spot for tortoiseshells and calicos
 - Spending time at the library
 - Long walks
